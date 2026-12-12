@@ -8,6 +8,8 @@ output: html_document
 
 -----
 
+> **This course is archived.** It was taught from 2021 to 2025 and is no longer updated. The materials stay online for reference under [CC0 1.0](https://github.com/AgrDataSci/intro-Rstats/blob/main/LICENSE). Some code and package versions may be out of date.
+
 Welcome to "Introduction to R". The aim is that you learn the principles of R software for data management and analysis.  
 
 These are the topics that we are going to study 
